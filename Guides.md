@@ -1,1 +1,0 @@
-Here I'll provide some guides about hacking in CS:GO.
