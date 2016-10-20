@@ -21,7 +21,7 @@ Here I'll provide a guide to obtain a way to find the writeable memory address f
 Repeat these Steps until the results are not decreasing.
 We know the SetViewAngle function is in engine.dylib. So here's a small Hint to find your Target memory address fast
 > Hint: Open new Bit Slicer window (CMD + N), add two new Values to Bit Slicer. In the address column add
-> `base("/engine.dylib"` and on the second added value add as address `base("/client.dylib")`. Our SetViewAngle address must be between those two addresses.
+> `base("/engine.dylib")` and on the second added value add as address `base("/client.dylib")`. Our SetViewAngle address must be between those two addresses.
 
 #### Finding the right one
 This is very easy
