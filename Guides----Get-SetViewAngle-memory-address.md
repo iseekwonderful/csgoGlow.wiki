@@ -8,7 +8,7 @@ Here I'll provide a guide to obtain a way to find the writeable memory address f
 #### Start
 - Start CS:GO (optional set it up in window mode)
 - Open the CS:GO console and load a map with `map de_dust` for example
-- Execute the following command to console after u moved the hack_srv.cfg to ur config folder (/Users/<username>/lib/Application Support/Steam/userdata/<xxx>/730/local/cfg/): `exec hack_srv`
+- Execute the following command to console after u moved the hack_srv.cfg to ur config folder (/Users/*username*/lib/Application Support/Steam/userdata/*xxx*/730/local/cfg/): `exec hack_srv`
 - Tab to Desktop and open Bit Slicer
 - Attach the CS:GO (csgo_osx64) to Bit Slicer
 
